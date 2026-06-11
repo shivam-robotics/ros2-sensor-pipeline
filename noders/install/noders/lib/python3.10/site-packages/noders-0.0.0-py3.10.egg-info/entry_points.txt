@@ -1,0 +1,5 @@
+[console_scripts]
+decision = noders.subscriber2:main
+listener = noders.subscriber1:main
+talker = noders.publisher:main
+

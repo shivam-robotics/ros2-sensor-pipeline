@@ -1,0 +1,22 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/shivam_bot/rs/install/noders/lib/python3.10/site-packages",
+        "/home/shivam_bot/ros/install/noders/lib/python3.10/site-packages",
+        "/home/shivam_bot/ros/install/node1/lib/python3.10/site-packages",
+        "/home/shivam_bot/ros/install/Node1/lib/python3.10/site-packages",
+        "/home/shivam_bot/ros2_ws/build/my_robot_controller",
+        "/home/shivam_bot/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/shivam_bot/rs/install/noders/lib/python3.10/site-packages",
+        "/home/shivam_bot/ros/install/noders/lib/python3.10/site-packages",
+        "/home/shivam_bot/ros/install/node1/lib/python3.10/site-packages",
+        "/home/shivam_bot/ros/install/Node1/lib/python3.10/site-packages",
+        "/home/shivam_bot/ros2_ws/build/my_robot_controller",
+        "/home/shivam_bot/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}

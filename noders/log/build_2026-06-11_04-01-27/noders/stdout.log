@@ -1,0 +1,45 @@
+running egg_info
+creating build/noders/noders.egg-info
+writing build/noders/noders.egg-info/PKG-INFO
+writing dependency_links to build/noders/noders.egg-info/dependency_links.txt
+writing entry points to build/noders/noders.egg-info/entry_points.txt
+writing requirements to build/noders/noders.egg-info/requires.txt
+writing top-level names to build/noders/noders.egg-info/top_level.txt
+writing manifest file 'build/noders/noders.egg-info/SOURCES.txt'
+reading manifest file 'build/noders/noders.egg-info/SOURCES.txt'
+writing manifest file 'build/noders/noders.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/shivam_bot/rs/src/noders/build/noders/build
+creating /home/shivam_bot/rs/src/noders/build/noders/build/lib
+creating /home/shivam_bot/rs/src/noders/build/noders/build/lib/noders
+copying noders/__init__.py -> /home/shivam_bot/rs/src/noders/build/noders/build/lib/noders
+copying noders/subscriber2.py -> /home/shivam_bot/rs/src/noders/build/noders/build/lib/noders
+copying noders/subscriber1.py -> /home/shivam_bot/rs/src/noders/build/noders/build/lib/noders
+copying noders/publisher.py -> /home/shivam_bot/rs/src/noders/build/noders/build/lib/noders
+running install
+running install_lib
+creating /home/shivam_bot/rs/src/noders/install/noders/lib/python3.10/site-packages/noders
+copying /home/shivam_bot/rs/src/noders/build/noders/build/lib/noders/__init__.py -> /home/shivam_bot/rs/src/noders/install/noders/lib/python3.10/site-packages/noders
+copying /home/shivam_bot/rs/src/noders/build/noders/build/lib/noders/subscriber2.py -> /home/shivam_bot/rs/src/noders/install/noders/lib/python3.10/site-packages/noders
+copying /home/shivam_bot/rs/src/noders/build/noders/build/lib/noders/subscriber1.py -> /home/shivam_bot/rs/src/noders/install/noders/lib/python3.10/site-packages/noders
+copying /home/shivam_bot/rs/src/noders/build/noders/build/lib/noders/publisher.py -> /home/shivam_bot/rs/src/noders/install/noders/lib/python3.10/site-packages/noders
+byte-compiling /home/shivam_bot/rs/src/noders/install/noders/lib/python3.10/site-packages/noders/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/shivam_bot/rs/src/noders/install/noders/lib/python3.10/site-packages/noders/subscriber2.py to subscriber2.cpython-310.pyc
+byte-compiling /home/shivam_bot/rs/src/noders/install/noders/lib/python3.10/site-packages/noders/subscriber1.py to subscriber1.cpython-310.pyc
+byte-compiling /home/shivam_bot/rs/src/noders/install/noders/lib/python3.10/site-packages/noders/publisher.py to publisher.cpython-310.pyc
+running install_data
+creating /home/shivam_bot/rs/src/noders/install/noders/share/ament_index
+creating /home/shivam_bot/rs/src/noders/install/noders/share/ament_index/resource_index
+creating /home/shivam_bot/rs/src/noders/install/noders/share/ament_index/resource_index/packages
+copying resource/noders -> /home/shivam_bot/rs/src/noders/install/noders/share/ament_index/resource_index/packages
+copying package.xml -> /home/shivam_bot/rs/src/noders/install/noders/share/noders
+creating /home/shivam_bot/rs/src/noders/install/noders/share/noders/launch
+copying launch/work.launch.py -> /home/shivam_bot/rs/src/noders/install/noders/share/noders/launch
+running install_egg_info
+Copying build/noders/noders.egg-info to /home/shivam_bot/rs/src/noders/install/noders/lib/python3.10/site-packages/noders-0.0.0-py3.10.egg-info
+running install_scripts
+Installing decision script to /home/shivam_bot/rs/src/noders/install/noders/lib/noders
+Installing listener script to /home/shivam_bot/rs/src/noders/install/noders/lib/noders
+Installing talker script to /home/shivam_bot/rs/src/noders/install/noders/lib/noders
+writing list of installed files to '/home/shivam_bot/rs/src/noders/build/noders/install.log'
